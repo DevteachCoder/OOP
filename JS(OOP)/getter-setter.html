@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Classes: Getters & Setters</h2>
+
+
+    <script>
+        class Square {
+            constructor(_width) {
+                this.width = _width;
+                this.height = _width
+            }
+
+            get Area() {
+                return this.width * this.height;
+            }
+        }
+
+        let square1 = new Square(25);
+        console.log(square1.Area);
+        
+    </script>
+</body>
+</html>
